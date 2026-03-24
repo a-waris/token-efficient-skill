@@ -1,0 +1,14 @@
+{
+  "plugins": [
+    {
+      "name": "token-efficient",
+      "description": "Reduce token consumption 2-3x with three adaptive modes (balanced, aggressive, context-aware). Works across all tasks: coding, architecture, writing, research.",
+      "skills": [
+        {
+          "name": "token-efficient",
+          "path": "token-efficient"
+        }
+      ]
+    }
+  ]
+}
